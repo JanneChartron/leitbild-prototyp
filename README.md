@@ -13,6 +13,7 @@ Die ganze Projektdokumentation liegt als Markdown im Ordner [`docs/`](docs/):
 
 ## Design-Sprint-Prototyp
 
-`index.html` ist der klickbare Prototyp aus dem Design Sprint 2 (Idea-Projekt). Er ist reines HTML/JS ohne Backend und ohne echte KI.
+Den klickbaren Prototyp aus dem Design Sprint 2 (Idea-Projekt) hat Neo gebaut. Mit ihm haben wir die Nutzertests gemacht:
+[Leitbild – Prototyp](https://claude.ai/artifact/FMaxQRw3UsgxqucKrsDJwz)
 
-Live: https://jannechartron.github.io/leitbild-prototyp/
+Er ist reines HTML/JS ohne Backend und ohne echte KI. `index.html` in diesem Repo ist ein früherer Entwurf.
