@@ -5,12 +5,12 @@ Stand: erste Fassung vom 10.12.2026
 
 ## Aufgabenverteilung
 
-| Bereich | Verantwortlich | Stellvertretung |
-| --- | --- | --- |
-| Backend, CI/CD, Deployment | Janne | Joel |
-| Bild-KI-Anbindung, Brand-Check | Joel | Janne |
-| Frontend und UX | Neo | Valentin |
-| Freigabe und Export, Nutzertests, Doku | Valentin | Neo |
+| Bereich | Verantwortlich |
+| --- | --- |
+| Backend, CI/CD, Deployment | Janne |
+| Bild-KI-Anbindung, Brand-Check | Joel |
+| Frontend und UX | Neo |
+| Freigabe und Export, Nutzertests, Doku | Valentin |
 
 - Jede Aufgabe ist ein **GitHub-Issue** mit einer verantwortlichen Person. Ein Issue ist so klein, dass es in einer Lektion fertig wird.
 - Die Issues liegen auf einem **GitHub-Project-Board** mit den Spalten *Offen*, *In Arbeit*, *Review*, *Fertig*.
