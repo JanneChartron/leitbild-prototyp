@@ -1,0 +1,15 @@
+# Secrets (siehe docs/risiken.md, R4)
+.env
+.env.*
+!.env.example
+
+# Abhaengigkeiten und Build
+node_modules/
+target/
+build/
+dist/
+
+# IDE und Logs
+.idea/
+.vscode/
+*.log
