@@ -21,7 +21,7 @@ Stand: erste Fassung vom 10.12.2026
 
 - **Eigene Identität:** Jede Person committet mit eigenem Namen und eigener E-Mail, die mit ihrem GitHub-Konto verknüpft ist (`git config user.name` und `git config user.email`). Kein Committen über den Laptop oder das Konto einer anderen Person.
 - **Feature-Branches:** Gearbeitet wird nur auf `feature/<thema>`, zum Beispiel `feature/brand-check`. Niemand committet direkt auf `main`.
-- **Pull Request:** Jede Änderung kommt per Pull Request auf `main`. Die Beschreibung verweist auf das Issue (`Closes #12`) und sagt, ob und wofür KI genutzt wurde.
+- **Pull Request:** Jede Änderung kommt per Pull Request auf `main`. Die Beschreibung verweist auf das Issue (`Closes #12`) und enthält den Abschnitt «KI-Einsatz» (siehe unten).
 - **Review:** Eine andere Person reviewt und genehmigt den Pull Request. Wer den Code geschrieben hat, merged nicht ohne diese Genehmigung.
 - **Merge:** Wir mergen mit einem Merge-Commit. Keine Squash-Merges und kein Force-Push auf `main`, damit die Commits jeder Person im Verlauf sichtbar bleiben.
 - **Commits:** klein und mit einer Nachricht, die sagt, was sich ändert (z. B. «Brand-Check: Farbanteil berechnen»).
@@ -30,7 +30,7 @@ Stand: erste Fassung vom 10.12.2026
 
 - **Werkzeuge:** Wir nutzen KI-Assistenten (z. B. Claude, ChatGPT, GitHub Copilot) zum Erklären, für Entwürfe von Code und Tests und zum Finden von Fehlern.
 - **Projektregeln für die KI:** In `AGENTS.md` im Repo stehen Stack, Ordnerstruktur, Namensregeln und Verbote (z. B. keine Secrets in den Code, keine neuen Abhängigkeiten ohne Absprache). Alle im Team geben der KI diese Datei mit.
-- **Transparenz:** Auch Code, der mit KI entstanden ist, committet die Person unter ihrem eigenen Namen. Hat eine KI wesentlich mitgeschrieben, steht im Commit die Zeile `Co-Authored-By: <Name der KI>`. Im Pull Request steht kurz, wofür die KI genutzt wurde.
+- **Transparenz:** Auch Code und Doku, die mit KI entstanden sind, committet die Person unter ihrem eigenen Namen, denn sie ist dafür verantwortlich. In Commits stehen keine `Co-Authored-By`-Zeilen für KI. Stattdessen steht in jedem Pull Request ein Abschnitt «KI-Einsatz»: welches Werkzeug, wofür und was man selbst geprüft hat.
 - **Verstehen vor Mergen:** Wer einen Pull Request öffnet, muss jede Zeile erklären können. Die reviewende Person stellt dazu mindestens eine Verständnisfrage im Pull Request (z. B. «Warum ist der Grenzwert 85 %?»). Wenn die Antwort fehlt, wird nicht gemerged.
 - **Daten:** In Prompts kommen keine API-Keys, Passwörter oder echten Firmendaten, nur die fiktiven Velotto-Daten.
 - **1:1 Check:** Vor dem Check geht jede Person ihre eigenen Pull Requests und die Risiken durch und erklärt sie einer anderen Person aus dem Team ohne Hilfsmittel.
