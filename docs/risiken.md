@@ -31,7 +31,7 @@ Wenn Punkt 1 oder 2 nicht machbar ist, lohnt sich die grössere Investition in L
 ## 2 Technische Ausgangslage
 
 - **Stack:** React (Frontend), Spring Boot mit REST-API (Backend), MySQL (Datenbank). Den gleichen Stack haben wir im Testkonzept für M450 festgelegt.
-- **Design-Sprint-Prototyp:** Den klickbaren Prototyp aus dem Design Sprint hat Neo als HTML/JS-Seite gebaut ([Leitbild – Prototyp](https://claude.ai/artifact/FMaxQRw3UsgxqucKrsDJwz)). Er zeigt den ganzen Ablauf: Idee, Rückfrage zum Produkt, Brand-Check, Studio mit Versionen und Formaten, Freigabe durch Marco und Export. Die Bilder sind fest hinterlegte Beispielfotos, Prompt und Score (71 → 94 von 100) sind nur simuliert. Ein Backend und echte KI-Aufrufe gibt es noch nicht.
+- **Design-Sprint-Prototyp:** Den klickbaren Prototyp aus dem Design Sprint hat Neo als HTML/JS-Seite gebaut. Er liegt als [`index.html`](../index.html) im Repo und läuft auf [GitHub Pages](https://jannechartron.github.io/leitbild-prototyp/). Er zeigt den ganzen Ablauf: Idee, Rückfrage zum Produkt, Brand-Check, Studio mit Versionen und Formaten, Freigabe durch Marco und Export. Die Bilder sind fest hinterlegte Beispielfotos, Prompt und Score (71 → 94 von 100) sind nur simuliert. Ein Backend und echte KI-Aufrufe gibt es noch nicht.
 - **Noch offen:** der Anbieter der Bild-KI und das Hosting für Backend und Datenbank. Beides entscheiden wir in der ersten Prototyp-Lektion (siehe R1 und R6).
 
 ## 3 Risikotabelle
