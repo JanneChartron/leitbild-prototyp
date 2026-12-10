@@ -13,7 +13,7 @@ Die ganze Projektdokumentation liegt als Markdown im Ordner [`docs/`](docs/):
 
 ## Design-Sprint-Prototyp
 
-Den klickbaren Prototyp aus dem Design Sprint 2 (Idea-Projekt) hat Neo gebaut. Mit ihm haben wir die Nutzertests gemacht:
-[Leitbild – Prototyp](https://claude.ai/artifact/FMaxQRw3UsgxqucKrsDJwz)
+Den klickbaren Prototyp aus dem Design Sprint 2 (Idea-Projekt) hat Neo gebaut. Mit ihm haben wir die Nutzertests gemacht. Er liegt als [`index.html`](index.html) in diesem Repo und läuft auf GitHub Pages:
+[jannechartron.github.io/leitbild-prototyp](https://jannechartron.github.io/leitbild-prototyp/)
 
-Er ist reines HTML/JS ohne Backend und ohne echte KI. `index.html` in diesem Repo ist ein früherer Entwurf.
+Er ist reines HTML/JS ohne Backend und ohne echte KI. Die Bilder sind fest hinterlegte Beispielfotos, Prompt und Score (71 → 94 von 100) sind nur simuliert. Der frühere Entwurf von `index.html` bleibt im Git-Verlauf.
