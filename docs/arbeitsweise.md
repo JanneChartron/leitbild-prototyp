@@ -9,11 +9,12 @@ Stand: erste Fassung vom 10.12.2026
 | --- | --- |
 | Backend, CI/CD, Deployment | Janne |
 | Bild-KI-Anbindung, Brand-Check | Joel |
-| Frontend und UX | Neo |
+| Frontend und UX, Product Owner (Prioritäten) | Neo |
 | Freigabe und Export, Nutzertests, Doku | Valentin |
 
 - Jede Aufgabe ist ein **GitHub-Issue** mit einer verantwortlichen Person. Ein Issue ist so klein, dass es in einer Lektion fertig wird.
 - Die Issues liegen auf einem **GitHub-Project-Board** mit den Spalten *Offen*, *In Arbeit*, *Review*, *Fertig*.
+- Neo legt als **Product Owner** die Reihenfolge der Issues fest: zuerst die Issues zu K1 bis K3, danach der Rest. Die anderen sagen im Abgleich, wenn etwas blockiert oder länger dauert.
 - Jeder kritische Umsetzungspunkt (K1 bis K3 in [risiken.md](risiken.md)) ist ein eigenes Label. So sieht man, was zu welchem Risiko gehört.
 - Zu Beginn jeder Lektion kurzer Abgleich (5 Minuten): Was ist fertig, was blockiert, wer übernimmt was.
 
