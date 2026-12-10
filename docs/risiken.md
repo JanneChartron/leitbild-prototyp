@@ -18,7 +18,7 @@ Stand: erste Fassung vom 10.12.2026
 | Janne Chartron | CTO / Techlead | Architektur, Backend, CI/CD und Deployment |
 | Joel Trachsler | AI-Manager | Anbindung der Bild-KI, Regeln des Brand-Checks |
 | Neo Stutz | CEO / UX | Frontend und UX, Product Owner (Prioritäten) |
-| Valentin Ruetz | Marketing | Freigabe- und Export-Ablauf, Nutzertests |
+| Valentin Ruetz | Marketing | Freigabe- und Export-Ablauf, Nutzertests, Doku |
 
 **Was der PoC beweisen soll:**
 
@@ -49,7 +49,7 @@ Bewertung: Wahrscheinlichkeit und Auswirkung je **niedrig / mittel / hoch**.
 | R7 | Die Generierung dauert länger, als ein normaler HTTP-Request offen bleibt. Der Browser oder der Hoster bricht ab. | mittel | mittel | Asynchroner Ablauf: `POST /auftraege` legt einen Auftrag an und antwortet sofort, das Frontend fragt den Status regelmässig ab. | Janne, Neo |
 | R8 | Niemand im Team hat bisher eine Bild-KI-API aus eigenem Code angesprochen. Die Einarbeitung kostet mehr Zeit als geplant. | hoch | mittel | Den Spike aus R1 als Erstes machen: kleinster möglicher Aufruf, Ergebnis im Repo dokumentieren. Wissen im Review an alle weitergeben. | Joel |
 | R9 | Die API unterstützt nicht alle Formate (Post 1:1, Story 9:16, Banner 16:9). | mittel | niedrig | Im Spike aus R1 mitprüfen. Sonst im Backend auf das Format zuschneiden. | Neo |
-| R10 | Produktfotos und Brand-Regeln gehen an einen externen KI-Anbieter. Echte Firmen geben vertrauliche Daten nicht einfach heraus. | mittel | mittel | Im PoC nur fiktive Velotto-Daten verwenden. Nutzungs- und Datenschutzbedingungen des gewählten Anbieters lesen und das Ergebnis im PoC-Fazit festhalten. | Valentin |
+| R10 | Produktfotos und Brand-Regeln gehen an einen externen KI-Anbieter. Echte Firmen geben vertrauliche Daten nicht einfach heraus. | mittel | mittel | Im PoC nur fiktive Velotto-Daten verwenden. Im Spike aus R1 die Nutzungs- und Datenschutzbedingungen beider Anbieter prüfen (Werden hochgeladene Bilder gespeichert oder fürs Training genutzt? Wo liegen die Daten?) und in den Entscheid einbeziehen. Ergebnis im PoC-Fazit festhalten. | Valentin |
 
 ## 4 Priorisierung
 
